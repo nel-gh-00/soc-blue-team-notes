@@ -21,6 +21,8 @@ Repositorio de ciberseguridad defensiva (*Blue Team*), análisis de sistemas, ha
    - **Descripción:** Auditoría de robustez de credenciales NTLM mediante técnicas de descifrado offline con tablas precalculadas (*rainbow tables*) utilizando Ophcrack Live CD, evaluando el impacto de contraseñas débiles.
 6. **`file-encryption-system-integrity.md`**
    - **Descripción:** Implementación de cifrado a nivel de sistema de archivos con EFS en entornos NTFS, gestión de claves de recuperación y comprobación de la integridad del sistema operativo mediante *System File Checker* (SFC) y hashes criptográficos.
+7. **`windows-firewall-and-tasks.md`**
+   - **Descripción:** Bastionado del Firewall de Windows con Seguridad Avanzada, gestión de directivas (.wfw), auditoría de logs de tráfico (pfirewall.log), control de acceso en recursos compartidos SMB/RDP y automatización defensiva mediante el Programador de Tareas ante eventos del kernel.
 
 ---
 
